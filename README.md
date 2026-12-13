@@ -379,28 +379,6 @@ This allows the business to prioritize customers for retention review instead of
 | Version Control | Git, GitHub |
 | Application Framework | Streamlit (if included in the final deployment) |
 
----
-
-## 📁 Project Structure
-
-```text
-HUB-B14_TelecomPlanFitAnalysis/
-│
-├── UC05_Streamlit_Deployment_Starter/
-│   ├── app.py
-│   ├── requirements.txt
-│   ├── models/
-│   └── data/
-│
-├── notebooks/
-│   ├── data_inspection.ipynb
-│   ├── exploratory_data_analysis.ipynb
-│   ├── classification.ipynb
-│   └── regression.ipynb
-│
-├── README.md
-└── requirements.txt
-```
 
 *Update this illustrative structure to match the actual committed repository files.*
 
