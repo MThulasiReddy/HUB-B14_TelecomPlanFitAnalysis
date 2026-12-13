@@ -1,0 +1,22 @@
+from pathlib import Path
+import shutil
+
+deployment_dir = Path("UC05_Streamlit_Deployment")
+deployment_dir.mkdir(exist_ok=True)
+
+artifact_files = [
+    "churn_model.pkl",
+    "churn_preprocessor.pkl",
+    "usage_regression_model.pkl",
+    "regression_preprocessor.pkl",
+    "kmeans_model.pkl",
+    "kmeans_scaler.pkl",
+]
+
+for filename in artifact_files:
+    source = OUTPUT_DIR / filename
+    if not source.exists():
+        raise FileNotFoundError(f"Expected artifact not found: {source}")
+    shutil.copy2(source, deployment_dir / filename)
+
+print("Copied all deployment artifacts to:", deployment_dir.resolve())
