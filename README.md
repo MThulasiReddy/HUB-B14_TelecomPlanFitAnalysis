@@ -380,7 +380,6 @@ This allows the business to prioritize customers for retention review instead of
 | Application Framework | Streamlit (if included in the final deployment) |
 
 
-*Update this illustrative structure to match the actual committed repository files.*
 
 ---
 
